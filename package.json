@@ -1,0 +1,45 @@
+{
+  "name": "peek",
+  "version": "1.0.0",
+  "description": "Pipe browser console output straight into your repo so Claude Code can read what actually broke. Works in Chrome, Zen, Safari, and any browser with a userscript manager.",
+  "type": "module",
+  "bin": {
+    "peek": "./scripts/server.js"
+  },
+  "scripts": {
+    "start": "node scripts/server.js"
+  },
+  "files": [
+    "scripts/",
+    "hooks/",
+    "extension/",
+    "userscript/",
+    "references/",
+    "SKILL.md",
+    "plan.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "browser-console",
+    "debug",
+    "devtools",
+    "vibe-coding",
+    "feedback-loop"
+  ],
+  "author": "Dhruv Premani",
+  "license": "MIT",
+  "homepage": "https://github.com/DhruvPremani1017/peek#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DhruvPremani1017/peek.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DhruvPremani1017/peek/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Peek",
+  "version": "1.0.0",
+  "description": "Streams browser console output to your local repo so Claude Code can read it. For Chromium browsers (Chrome, Edge, Brave, Arc, Opera, Vivaldi).",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["injected.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "ISOLATED",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Peek"
+  }
+}
