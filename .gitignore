@@ -13,3 +13,8 @@ yarn-error.log*
 
 # This skill's own output (in case someone runs the server inside this repo while testing)
 .peek/
+
+# Per-maintainer Claude Code working instructions (workflow, never code).
+# Each contributor keeps their own; not a project convention.
+CLAUDE.md
+CLAUDE.local.md
